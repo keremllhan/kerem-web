@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerem - Futbol Efsaneleri ve Tarihi Anlar</title>
+    <link rel="stylesheet" href="styles.css?v=3">
+</head>
+
+<body>
+
+    <!-- Üst Yönlendirmeler -->
+    <div class="header-welcome">Kerem'in web sayfalarına hoş geldiniz...</div>
+    <br>
+
+    <div class="nav-container">
+        <a href="index.html" class="modern-btn">Ana Sayfaya Geri Dön</a>
+        <a href="futbol_klavuzu.html" class="modern-btn">Futbol Kılavuzu: Kurallar ve Evrim</a>
+    </div>
+
+    <h1 style="text-align: center;">Tarihe Geçen Anlar ve Görsel Detaylar</h1>
+
+    <!-- 1. Efsane Stadyumlar -->
+    <div class="content-box">
+        <h2>1. Efsane Stadyumlar</h2>
+        <p>Dünya kupalarına, efsanevi maçlara ev sahipliği yapmış tarihi mabetler.</p>
+        <div style="text-align: center; margin-top: 15px;">
+            <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=400&q=80"
+                alt="Maracana Stadyumu" style="width: 100%; max-width: 400px; height: auto; border-radius: 12px;">
+        </div>
+    </div>
+
+    <!-- 2. Efsane Formayı Giy -->
+    <div class="content-box">
+        <h2>2. Efsane Formayı Giy</h2>
+        <p>Ruhunu sahada hisset! Favori efsanenizin formasına göz atmak için görselin üzerine tıklayabilirsiniz.</p>
+        <div style="text-align: center; margin-top: 15px;">
+            <a href="https://www.google.com/search?q=tarihi+futbol+formalar%C4%B1" target="_blank"
+                title="Tarihi formaları incelemek için tıklayın">
+                <img src="https://images.unsplash.com/photo-1540329062391-7dbcb2ff444c?auto=format&fit=crop&w=120&q=80"
+                    alt="Efsane Forma"
+                    style="width: 120px; height: 120px; border: 3px solid var(--primary-color); object-fit: cover; border-radius: 16px; background-color: white;">
+            </a>
+        </div>
+    </div>
+
+    <!-- 3. Unutulmaz Goller -->
+    <div class="content-box">
+        <h2>3. Unutulmaz Goller</h2>
+        <p>Pele, Maradona, Messi, Ronaldo... Akıllara kazınan eşsiz yeteneklerin sergilendiği o anlar.</p>
+        <div style="text-align: center; margin-top: 15px;">
+            <img src="https://media.giphy.com/media/l41YoV54ZT606BGO4/giphy.gif" alt="Unutulmaz Gol" 
+                 style="width: 100%; max-width: 300px; border-radius: 12px;">
+        </div>
+    </div>
+
+    <!-- 4. Altın Kramponlar -->
+    <div class="content-box">
+        <h2>4. Altın Kramponlar</h2>
+        <div class="float-box" style="border: 1px dashed rgba(255,255,255,0.2); padding: 20px; border-radius: 12px; background: rgba(0,0,0,0.2);">
+            <!-- Resmi sağa float komutu ile yaslama örneği -->
+            <img src="https://images.unsplash.com/photo-1560272564-c83b66b1ad12?auto=format&fit=crop&w=150&q=80"
+                alt="Efsane Krampon" style="width: 150px; border-radius: 50%;">
+            Dünyanın gelmiş geçmiş en iyi futbolcuları, bu kramponlarla tarih yazdılar. Görmüş olduğunuz gibi metnimiz,
+            <b>float: right</b> ile sağa yasladığımız krampon resminin solundan dolanarak aşağıya inmeye devam ediyor. Bu
+            özel tasarım kramponlar ile yıldız isimler, meşin yuvarlağa hayat vererek kitleleri peşinden sürükledi.
+        </div>
+    </div>
+
+    <!-- 5. Efsane Futbol Sahası -->
+    <div class="content-box center-card">
+        <h2>5. Efsane Futbol Saha Bölgeleri</h2>
+        <p>Sahanın temel bölgelerine (Kale veya Orta Saha çemberi) tıklayarak etkileşimli bilgileri görebilirsiniz.</p>
+
+        <!-- Resim Haritası Kullanımı -->
+        <div style="display: inline-block; position: relative;">
+            <img src="https://images.unsplash.com/photo-1574629810360-7efbb212fa9f?auto=format&fit=crop&w=500&q=80"
+                alt="Futbol Sahası" usemap="#sahaharitasi"
+                style="width: 100%; max-width: 500px; height: auto; border-radius: 12px;">
+        </div>
+
+        <map name="sahaharitasi">
+            <!-- Kaleye tahmini bölgesine tıklama alanı -->
+            <area shape="rect" coords="50,150,150,250" alt="Kale" href="javascript:void(0);"
+                onclick="alert('Efsanevi kalecilerin uçarak golleri çıkardığı kale çizgisi!');" title="Kale Bölgesi">
+            <!-- Orta saha çemberine tıklama alanı (Daire) -->
+            <area shape="circle" coords="250,200,40" alt="Orta Saha" href="javascript:void(0);"
+                onclick="alert('Oyunun kalbi, maestrosu dediğimiz oyuncuların hükmettiği Merkez (Orta Saha) yuvarlağı!');"
+                title="Orta Yuvarlak">
+        </map>
+    </div>
+
+    <!-- 6. Futbol Tutkusu (Arka Plan Resmi) -->
+    <div class="content-box center-card" 
+         style="background-image: linear-gradient(rgba(11,17,30,0.65), rgba(11,17,30,0.85)), url('https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?auto=format&fit=crop&w=800&q=80'); background-repeat: no-repeat; background-position: center; background-size: cover; border: 1px solid var(--primary-color);">
+        <h2 style="text-shadow: 2px 2px 8px #000000; color: #ffffff;">Tribünler Sizi Bekliyor!</h2>
+        <p style="text-shadow: 1px 1px 4px #000000; font-size: 1.15rem; color: #f3f4f6; margin-bottom: 0;">Futbol, binlerce kişinin kalbinin aynı anda atmasıdır.</p>
+    </div>
+
+    <!-- 7. Görsel Optimizasyon -->
+    <div class="content-box">
+        <h2>7. Görsel Optimizasyon</h2>
+        <p>İnternet kotanızı korumak adına tarayıcınızın pencere genişliğine göre alttaki futbol resmi otomatik değişmektedir.</p>
+        <div style="border: 1px dashed var(--primary-color); padding: 20px; border-radius: 12px; background: rgba(0,0,0,0.2); text-align: center;">
+            <p style="font-size: 0.95rem; margin-bottom: 15px;"><b>Test Edin:</b> Web tarayıcınızın penceresini sağdan sola daraltıp genişleterek resmin ekran boyutuna göre nasıl değiştiğini görün.</p>
+            <picture>
+                <!-- Ekran büyükse (Masaüstü): Geniş Stadyum -->
+                <source media="(min-width: 650px)"
+                    srcset="https://images.unsplash.com/photo-1508344928928-768eb219fdfb?auto=format&fit=crop&w=600&q=80">
+                <!-- Ekran orta boydaysa (Tablet): Top oynayan futbolcular -->
+                <source media="(min-width: 465px)"
+                    srcset="https://images.unsplash.com/photo-1529900965798-89c5e8519446?auto=format&fit=crop&w=400&q=80">
+                <!-- Çok dar ekran (Telefonsa): Yalnızca eski bir futbol topu çıksın -->
+                <img src="https://images.unsplash.com/photo-1508344928928-768eb219fdfb?auto=format&fit=crop&w=250&q=80"
+                    alt="Futbol Tutkusu" style="width: auto; max-width: 100%; border-radius: 8px;">
+            </picture>
+        </div>
+    </div>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Kerem'in Ödevi</h4>
+                <p>Bu web sitesi, Kerem tarafından Web Tasarımı ve Programlama dersi ödevi olarak hazırlanmıştır. Futbolun tarihini ve kurallarını tanıtmayı amaçlar.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Hızlı Menü</h4>
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="futbol_klavuzu.html">Futbol Kılavuzu</a></li>
+                    <li><a href="efsaneler.html">Efsaneler & Görseller</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>İletişim</h4>
+                <ul>
+                    <li><a href="mailto:kerem@ornek.com">E-posta Gönder</a></li>
+                    <li><a href="tel:+905555555555">Bizi Arayın</a></li>
+                    <li><span style="color: var(--text-secondary); font-size: 0.95rem;">İstanbul, Türkiye</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Kerem. Tüm Hakları Saklıdır.</p>
+            <div class="social-links">
+                <a href="https://github.com" target="_blank">GitHub</a>
+                <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                <a href="https://twitter.com" target="_blank">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
